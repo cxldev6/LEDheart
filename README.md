@@ -20,4 +20,4 @@ Provieded are ciruit diagrams and 3d-stl files.
 - 8 LEDs with 8x 100Ω resistors. 
 - A way to get 3D-printed items
 - A solidering iron and enough experience using it
-- 
+  
